@@ -1,0 +1,5 @@
+{
+  "name": "PromptCraft AI",
+  "description": "An AI-powered application to generate detailed development prompts for websites, CRMs, and software. Users can provide an initial idea, upload a UI design for style inspiration, and iteratively refine the prompt through a conversational interface.",
+  "requestFramePermissions": []
+}
